@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+### Fixed
+- the about popup behind other widgets ([#9](https://github.com/zomtec2311/compact_calendar_widget/issues/9)) @itsbrody
+- l10n: Danish translation for "Current"" improved. Thanks to Carl Erik Niemann
+
 ## 1.0.9
 
 ### Fixed
